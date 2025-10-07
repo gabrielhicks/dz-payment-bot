@@ -1,0 +1,13 @@
+{
+  "rpcUrl": "https://mainnet.helius-rpc.com/?api-key=YOUR_KEY",
+  "logLevel": "info",
+  "keyPairs": [
+    {
+      "identityKey": "validator_identity_pubkey",
+      "voteKey": "validator_vote_pubkey",
+      "privateKey": [
+        /* 64-byte secret key array */
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=DoubleZero Optimistic Payment Service - Deposits 5% of validator fees
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/dz-payment-bot
+Environment=NODE_ENV=production
+Environment=CONFIG_PATH=/home/ubuntu/dz-payment-bot/config.json
+ExecStart=/home/ubuntu/.local/share/pnpm/tsx index.ts
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=dz-payment-bot
+
+[Install]
+WantedBy=multi-user.target

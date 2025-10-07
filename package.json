@@ -1,0 +1,35 @@
+{
+  "name": "dz-payment-bot",
+  "version": "1.0.0",
+  "description": "DoubleZero Optimistic Payment Service - Automatically deposits 5% of validator fees to DoubleZero",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx index.ts",
+    "dev": "tsx index.ts",
+    "query": "tsx query-payments.ts",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "keywords": ["solana", "payment", "doublezero", "systemd"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1",
+    "@saberhq/solana-contrib": "^3.0.0",
+    "@saberhq/token-utils": "^3.0.0",
+    "@solana/spl-stake-pool": "^1.1.8",
+    "@solana/web3.js": "^1.98.2",
+    "@thevault/zod-solana": "^0.1.0",
+    "@types/node": "^20.0.0",
+    "bignumber.js": "^9.3.0",
+    "typescript": "^5.0.0",
+    "zod": "^3.25.74"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
